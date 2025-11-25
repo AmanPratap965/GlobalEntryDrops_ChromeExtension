@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Entry Drops</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+</head>
+
+<body>
+    <div class="box m-3" style="width: 350px;">
+        <h1 class="title">Global Entry Drops</h1>
+
+        <div class="field">
+            <label for="" class="label">Status</label>
+            <span class="tag is-success" id="runningSpan">Running</span>
+            <span class="tag is-danger" id="stoppedSpan">Stopped</span>
+        </div>
+
+        <div class="field">
+            <label for="" class="label">Location ID</label>
+            <div class="select">
+                <select id="locationId">
+                </select>
+            </div>
+            <p id="locationIdError" class="help is-danger" style="display:none">Please select a location</p>
+        </div>
+        <div class="field">
+            <label for="" class="label">Start Date</label>
+            <div class="control">
+                <input type="date" class="input" id="startDate">
+            </div>
+            <p id="startDateError" class="help is-danger" style="display:none">Please select a start date</p>
+        </div>
+        <div class="field">
+            <label for="" class="label">End Date</label>
+            <div class="control">
+                <input type="date" class="input" id="endDate">
+            </div>
+            <p id="endDateError" class="help is-danger" style="display:none">Please select an end date</p>
+        </div>
+        <div class="field">
+            <button class="button is-success is-fullwidth" id="startButton">Save & Start</button>
+        </div>
+        <div class="field">
+            <button class="button is-danger is-fullwidth" id="stopButton">Stop</button>
+        </div>
+    </div>
+</body>
+<script src="popup.js"></script>
+<script src="./spacetime.min.js"></script>
+
+</html>
